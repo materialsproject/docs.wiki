@@ -8,6 +8,6 @@ Secure one of these auto-deployed branches by adding your name to a table row be
 | bashful  | [bashful.docs.materialsproject.org](http://bashful.docs.materialsproject.org)  | |
 | dopey  | [dopey.docs.materialsproject.org](http://dopey.docs.materialsproject.org)  | |
 | grumpy  | [grumpy.docs.materialsproject.org](http://grumpy.docs.materialsproject.org)  | |
-| happy  | [happy.docs.materialsproject.org](http://happy.docs.materialsproject.org)  | |
+| happy  | [happy.docs.materialsproject.org](http://happy.docs.materialsproject.org)  | Jordan |
 | sneezy  | [sneezy.docs.materialsproject.org](http://sneezy.docs.materialsproject.org)  | Alex |
 | sleepy  | [sleepy.docs.materialsproject.org](http://sleepy.docs.materialsproject.org)  | |
