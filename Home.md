@@ -9,5 +9,5 @@ Secure one of these auto-deployed branches by adding your name to a table row be
 | dopey  | [dopey.docs.materialsproject.org](dopey.docs.materialsproject.org)  | |
 | grumpy  | [grumpy.docs.materialsproject.org](grumpy.docs.materialsproject.org)  | |
 | happy  | [happy.docs.materialsproject.org](happy.docs.materialsproject.org)  | |
-| sneezy  | [sneezy.docs.materialsproject.org](sneezy.docs.materialsproject.org)  | |
+| sneezy  | [sneezy.docs.materialsproject.org](sneezy.docs.materialsproject.org)  | Alex |
 | sleepy  | [sleepy.docs.materialsproject.org](sleepy.docs.materialsproject.org)  | |
