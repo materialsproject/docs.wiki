@@ -37,10 +37,9 @@ git merge mp/master
 ```
 and, when you are ready to push and inspect changes at <dwarf-name>..docs.materialsproject.org,
 ```
-# NOTE: Only Persson group members can push branches to `mp`.
 git push
 ```
-and me sure to create a Pull Request against this branch when you'd like feedback. Put "WIP: " at the beginning of the Pull Request subject if you don't think it's ready to be merged yet ("WIP" -> "work in progress").
+(only member of the [docs team](https://github.com/orgs/materialsproject/teams/docs) can push to `mp` branches) and me sure to create a Pull Request against this branch when you'd like feedback. Put "WIP: " at the beginning of the Pull Request subject if you don't think it's ready to be merged yet ("WIP" -> "work in progress").
 
 | branch  | preview | user |
 | ------------- | ------------- | ------------- |
