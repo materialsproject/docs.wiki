@@ -29,6 +29,7 @@ git fetch --all
 to fetch the latest versions of every branch of each tracked repository ("remote") -- `mp` and your fork, `origin`. Finally, what you want to do is check out a local branch with your chosen name and set it's remote to be `mp`:
 ```
 git checkout -b <dwarf-name>
+# The below may fail (if `mp/<dwarf-name>` does not exist yet) but should give helpful hints.
 git branch --set-upstream-to mp/<dwarf-name>
 ```
 Ensure your local branch is consistent with `mp/master`
